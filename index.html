@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I’m Sorry, My Love</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+  color: #ffffff;
+  text-align: center;
+}
+
+section {
+  padding: 80px 22px;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.9;
+  opacity: 0.95;
+}
+
+.soft {
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+/* Fade in */
+.fade {
+  animation: fadeIn 1.6s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* Button */
+.btn {
+  margin-top: 30px;
+  background: #ffd6a5;
+  color: #2c2c2c;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-size: 15px;
+}
+
+/* Heart reveal */
+.hidden {
+  display: none;
+  margin-top: 30px;
+  animation: fadeIn 1.2s ease forwards;
+}
+</style>
+</head>
+
+<body>
+
+<!-- SECTION 1 -->
+<section class="fade">
+  <h1>Hey…</h1>
+  <p class="soft">
+    I know this isn’t easy to read.<br>
+    But it’s important to me that you do.
+  </p>
+</section>
+
+<!-- SECTION 2 -->
+<section class="fade">
+  <h2>I’m Sorry</h2>
+  <p>
+    I’m sorry for the moments I hurt you,<br>
+    even if I didn’t mean to.<br><br>
+
+    I’m sorry if my words felt careless,<br>
+    or my actions felt distant.<br><br>
+
+    I never want to be the reason<br>
+    you feel misunderstood, unimportant,<br>
+    or alone.
+  </p>
+</section>
+
+<!-- SECTION 3 -->
+<section class="fade">
+  <h2>Please know this</h2>
+  <p>
+    Hurting you was never my intention.<br>
+    But I understand that intention<br>
+    doesn’t erase impact.<br><br>
+
+    I’m listening.<br>
+    I’m learning.<br>
+    And I want to do better —<br>
+    not just say it.
+  </p>
+</section>
+
+<!-- SECTION 4 -->
+<section class="fade">
+  <h2>Why this matters</h2>
+  <p>
+    Because you are not just someone I love.<br><br>
+
+    You are my comfort.<br>
+    My safe place.<br>
+    My best friend.<br><br>
+
+    Loving you has shaped me,<br>
+    and losing your trust is something<br>
+    I never want to risk again.
+  </p>
+</section>
+
+<!-- SECTION 5 -->
+<section class="fade">
+  <h2>I love you</h2>
+  <p>
+    I love you in the quiet moments.<br>
+    I love you when things are easy.<br>
+    And I love you even when I get things wrong.<br><br>
+
+    I don’t want perfection.<br>
+    I want *us* — growing, learning,<br>
+    choosing each other again.
+  </p>
+
+  <button class="btn" onclick="reveal()">Tap if you’re still here 🤍</button>
+
+  <div class="hidden" id="heart">
+    <p>
+      Thank you for reading this.<br>
+      Thank you for being patient with me.<br><br>
+
+      If you’re willing,<br>
+      I’d really love the chance<br>
+      to make things right.
+    </p>
+  </div>
+</section>
+
+<script>
+function reveal() {
+  document.getElementById("heart").style.display = "block";
+}
+</script>
+
+</body>
+</html>
